@@ -1,6 +1,6 @@
 # Olá, eu sou o Nycolas 👋
 
-**Analista de Dados Jr.** — formado em Análise e Desenvolvimento de Sistemas pela Universidade Anhembi Morumbi.
+**Analista de Sistemas Jr.** — formado em Análise e Desenvolvimento de Sistemas pela Universidade Anhembi Morumbi.
 
 Comecei como aprendiz na operação de tecnologia da **Vivo (Telefônica Brasil)** e saí de lá como analista de sistemas. No caminho, o que mais me marcou foi descobrir que boa parte do trabalho operacional pode virar código — e que a diferença entre um processo manual e um automatizado costuma ser medida em horas de equipe por semana.
 
