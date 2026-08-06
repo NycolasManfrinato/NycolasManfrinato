@@ -2,7 +2,7 @@
 
 **Analista de Sistemas Jr.** — formado em Análise e Desenvolvimento de Sistemas pela Universidade Anhembi Morumbi.
 
-Comecei como aprendiz na operação de tecnologia da **Vivo (Telefônica Brasil)** e saí de lá como analista de sistemas. No caminho, o que mais me marcou foi descobrir que boa parte do trabalho operacional pode virar código — e que a diferença entre um processo manual e um automatizado costuma ser medida em horas de equipe por semana.
+Comecei como aprendiz na operação de tecnologia da **Vivo (Telefônica Brasil)** e saí de lá como analista de sistemas. No caminho, o que mais me marcou foi descobrir que boa parte do trabalho operacional pode virar código, e que a diferença entre um processo manual e um automatizado costuma ser medida em horas de equipe por semana.
 
 ---
 
@@ -18,7 +18,7 @@ Comecei como aprendiz na operação de tecnologia da **Vivo (Telefônica Brasil)
 ## 📌 Projetos em destaque
 
 ### [extrato-bancario-python-dio](https://github.com/NycolasManfrinato/extrato-bancario-python-dio)
-Saldo diário e deduplicação de extrato bancário em Python. Os dois desafios da DIO eram, na verdade, metades do mesmo problema: as duplicatas de um bug estavam contaminando o saldo. A ferramenta bônus junta os dois — no extrato de demonstração, a diferença entre deduplicar e não deduplicar é de **R$ 1.179,50**.
+Saldo diário e deduplicação de extrato bancário em Python. Os dois desafios da DIO eram, na verdade, metades do mesmo problema: as duplicatas de um bug estavam contaminando o saldo. A ferramenta bônus junta os dois, no extrato de demonstração, a diferença entre deduplicar e não deduplicar é de **R$ 1.179,50**.
 Inclui suíte de testes própria: 22 casos, só biblioteca padrão.
 
 ### [dio-python-desafios](https://github.com/NycolasManfrinato/dio-python-desafios)
